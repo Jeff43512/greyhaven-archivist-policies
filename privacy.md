@@ -18,7 +18,7 @@ During development, the application processes Discord interaction requests and t
 
 Discord interaction payloads may contain application, interaction, server, channel and user identifiers, as well as command content when applicable.
 
-The current application accepts authenticated PING requests and rejects other interaction types. It does not intentionally retain interaction payloads, retrieve general Discord message history, or maintain player character records.
+During restricted development, the application accepts authenticated PING requests and, once enabled, a single status command from the designated administrator in the designated server and channel. Application, server, channel and administrator user identifiers are maintained in restricted application configuration to enforce these checks. The status command returns a private response to the invoking user. Other interactions are rejected. The application does not intentionally retain interaction payloads, retrieve general Discord message history, or maintain player character records.
 
 ## 3. Operational monitoring
 
